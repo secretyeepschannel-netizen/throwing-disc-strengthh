@@ -1,0 +1,25 @@
+name: StrengthDisc
+version: ${project.version}
+main: dev.strengthdisc.StrengthDiscPlugin
+api-version: '1.21'
+description: A ricocheting throwing disc powered by the Strength SMP kill/death strength system.
+commands:
+  strength:
+    description: View or manage Strength.
+    usage: /strength [player] | /strength set <player> <amount> | /strength reload
+    permission: strengthdisc.use
+  strengthdisc:
+    description: Give the Strength Disc.
+    usage: /strengthdisc give [player]
+    permission: strengthdisc.admin
+  withdraw:
+    description: Turn 1 Strength into a Strength Shard item.
+    usage: /withdraw
+    permission: strengthdisc.use
+permissions:
+  strengthdisc.use:
+    description: Throw discs, check and withdraw Strength.
+    default: true
+  strengthdisc.admin:
+    description: Give discs, set Strength, reload config.
+    default: op

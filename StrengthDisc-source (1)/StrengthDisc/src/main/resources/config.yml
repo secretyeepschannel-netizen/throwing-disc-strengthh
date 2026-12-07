@@ -1,0 +1,40 @@
+# StrengthDisc configuration
+
+strength:
+  # Strength range. Kills raise it, deaths to players lower it.
+  min: -5
+  max: 5
+  starting: 0
+  gain-per-kill: 1
+  loss-per-death: 1
+
+disc:
+  # Damage = base-damage + (thrower's strength * damage-per-strength), never below min-damage.
+  # 2.0 damage = 1 heart.
+  base-damage: 6.0
+  damage-per-strength: 1.5
+  min-damage: 1.0
+
+  # How many throws before the disc breaks.
+  durability: 250
+
+  # Flight tuning (blocks per tick, 20 ticks = 1 second).
+  speed: 1.3
+  return-speed: 1.7
+  max-range: 28.0
+  hit-radius: 0.9
+  # Safety cut-off: the disc comes home after this many ticks no matter what.
+  max-flight-ticks: 200
+
+  # Ricochets before the disc turns around and returns.
+  base-bounces: 3
+  # Extra ricochets while the thrower is at max Strength (the disc also glows).
+  max-strength-bonus-bounces: 2
+  # Each ricochet makes the disc a little faster, up to this multiplier of base speed.
+  bounce-speed-gain: 1.08
+  max-speed-multiplier: 1.8
+
+  # Seconds between throws.
+  cooldown-seconds: 0.5
+
+  recipe-enabled: true
